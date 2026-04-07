@@ -1,11 +1,11 @@
 # Overview
 
-It is public template of assignment `"labrabota 3"` for FPMI students
+This project is a part of Laboratory Work No. 2 on "Programming Technologies and Methods". It demonstrates the creation of console applications using C and version control with Git and Repl.it.
 
 # Usage
 
-Please, edit README and add some details, as instance **{add your last name, first name and group number}**.
+**{Спритуло Алиса Юрьевна, 11 группа}**.
 
 # Building
 
-Please, import repository and use for repl.it project, which is defined in the assignment "labrabota 3".
+The project is built using the GCC compiler. Run the following command in the terminal to compile: gcc -o labrabota2-1 src/main.c
